@@ -30,6 +30,6 @@ Example on a weak page:
 The audit catches what a machine can. The **Landing Page CRO Kit** is the Claude skill that reviews the rest: does the headline keep the ad's promise, section order, proof, offer, form, mobile, measurement, live-page safety and A/B tests read down to revenue. Includes 30 rules with before → after examples, a six-step launch checklist, per-section scroll tracking and a worked before/after page.
 → **[Get the kit on Gumroad](https://misatrangro.gumroad.com/l/landing-page-cro)** · this script also on [Gumroad](https://misatrangro.gumroad.com/l/landing-page-audit)
 
-More from the same maker: [PM Review Skills](https://github.com/trangro1496/claude-pm-skills) · [Two Ways Shorts](https://github.com/trangro1496/two-ways-shorts) · [Motion Shelf](https://github.com/trangro1496/motion-shelf)
+More from the same maker: [PM Review Skills](https://github.com/trangro1496/claude-pm-skills) · [Two Ways Shorts](https://github.com/trangro1496/two-ways-shorts) · [Motion Shelf](https://github.com/trangro1496/motion-shelf) · [Funnel Math](https://github.com/trangro1496/funnel-math)
 
 MIT licence.
